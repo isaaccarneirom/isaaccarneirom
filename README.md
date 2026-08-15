@@ -33,8 +33,7 @@ const isaac = Developer.builder()
     "Git",
     "GitHub",
     "Docker",
-    "Railway",
-    "Vercel"
+    "Railway"
   ])
 
   .currentlyBuilding("Vekko")
